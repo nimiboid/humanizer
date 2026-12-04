@@ -3,11 +3,11 @@
   "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says.",
   "version": "4.0.0",
   "author": {
-    "name": "blader",
-    "url": "https://github.com/blader"
+    "name": "nimiboid",
+    "url": "https://github.com/nimiboid"
   },
-  "homepage": "https://github.com/blader/humanizer",
-  "repository": "https://github.com/blader/humanizer",
+  "homepage": "https://github.com/nimiboid/humanizer",
+  "repository": "https://github.com/nimiboid/humanizer",
   "license": "MIT",
   "keywords": ["writing", "editing", "humanize", "prose", "style"],
   "skills": ["./"]

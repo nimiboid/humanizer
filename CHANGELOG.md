@@ -19,7 +19,7 @@
 - Rewrote unclear sentences in `SKILL.md` and `README.md`. Coined terms such as "riders" and "shape edits" became plain words, and sentences that only announced or repeated a neighbor are gone. Step 3 now checks for dropped or changed facts first. Pattern 15 is now "Shallow -ing phrases". The README gives `/humanizer` as the only command (#330).
 - Added a blank line above each pattern label in `SKILL.md` so GitHub shows every label and example on its own line (#329).
 - The skill description no longer cites Wikipedia. The credit stays in the Source section and the README (#321).
-- Added a pi package manifest, so `pi install git:github.com/blader/humanizer` installs the skill (#315).
+- Added a pi package manifest, so `pi install git:github.com/nimiboid/humanizer` installs the skill (#315).
 - Removed the `$schema` key from the Claude plugin manifest, which caused a sync warning (#307).
 
 ## 3.1.0
